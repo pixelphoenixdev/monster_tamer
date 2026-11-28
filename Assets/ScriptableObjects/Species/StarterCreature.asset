@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b75e89f4a4f87b4c8d7d46e3aa4c8b7, type: 3}
+  m_Name: StarterCreature
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Creatures.CreatureSpeciesDefinition
+  id: pipling
+  displayName: Pipling
+  sprite: {fileID: 21300000, guid: 1ba7a92b832fb5d48a4b3157204ac7b6, type: 3}
+  color: {r: 0.3, g: 0.65, b: 1, a: 1}
+  lifeStage: 1
+  baseStats:
+    maxHP: 100
+    stamina: 100
+    attack: 10
+    defense: 10
+    speed: 10
+    obedience: 30
+    discipline: 30
+    intelligence: 20
+    loyalty: 30
+    stress: 10
+    mastery: []
+  evolutionBonus: []
+  affinity: {fileID: 11400000, guid: c45c98051b40a284691fe70a700663a8, type: 2}
+  skillPool:
+  - {fileID: 11400000, guid: 79028f5ee505b3d4492c4f96ce215369, type: 2}
+  - {fileID: 11400000, guid: 674a605b922026b44a243de37b227abb, type: 2}
+  - {fileID: 11400000, guid: 9eb9dd2411434401b60152aefeba0e61, type: 2}
+  startingCommands:
+  - {fileID: 11400000, guid: cfd91b0fd7f67d0409c968e871411e1f, type: 2}
+  - {fileID: 11400000, guid: 8059697241446444cae9ab3ce7ae5bfd, type: 2}
+  - {fileID: 11400000, guid: 967d7ddd22124da46917089d5419f388, type: 2}
+  branches:
+  - {fileID: 11400000, guid: 999ae845e8e2d34418a634e5625e0abf, type: 2}
+  - {fileID: 11400000, guid: 83b50898714f98f4e9761571bc2f3402, type: 2}
+  workSuitability:
+  - job: {fileID: 11400000, guid: dd9cdc23065c41647b337417430ea24a, type: 2}
+    rank: 1
+  - job: {fileID: 11400000, guid: 656dd4230b714345b9c4b9f635ce0978, type: 2}
+    rank: 1
+  captureRate: 1

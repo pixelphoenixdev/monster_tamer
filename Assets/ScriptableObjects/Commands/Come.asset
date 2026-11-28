@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1827a8593aebb4842b3c9327629b8fc6, type: 3}
+  m_Name: Come
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Battle.CommandDefinition
+  id: come
+  displayName: Come!
+  description: Run back to the trainer and wait in front of them.
+  kind: 1
+  criterion: 0
+  tactic: 2
+  complexity: 0.2
+  cooldownSeconds: 2
+  orderDuration: 5
+  holdUntilNextCommand: 0
+  actionCost: 0
+  icon: {fileID: 0}
+  alwaysKnown: 1
+  intelligenceRequired: 0
+  prerequisite: {fileID: 0}

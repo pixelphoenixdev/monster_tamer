@@ -1,0 +1,21 @@
+﻿%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fbcdc5921637c6408f85959b1a11bf6, type: 3}
+  m_Name: BerryCrop
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Base.CropDefinition
+  id: berries
+  displayName: Berries
+  seed: {fileID: 11400000, guid: bcd2fd99f0ebce74ea115c98d59cc25f, type: 2}
+  hoursToGrow: 30
+  harvest: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+  harvestAmount: 3
+  seedsReturned: 2

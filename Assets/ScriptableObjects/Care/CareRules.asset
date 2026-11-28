@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1137014df21894a4b9849e01e1ea9a36, type: 3}
+  m_Name: CareRules
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Care.CareRules
+  wakeHour: 5
+  bedtimeHour: 19
+  lastMorningSleepHour: 2
+  napHours: 2
+  refreshedSleepMinimum: 50
+  sleepinessPerHourAwake: 4.5
+  sleepinessRecoveryPerHourAsleep: 12.5
+  sleepyThreshold: 70
+  sleepyPenalty: 0.25
+  injuredPenalty: 0.3
+  worldLossLoyalty: 50
+  careDebuffBelow: 0.2
+  careTier1At: 0.7
+  careTier2At: 0.9
+  careTierPoints: 5
+  careTierPercent: 0.1
+  wellnessHours: 4
+  refreshedBoost: 0.05
+  earlyRiserTrainingBoost: 0.1
+  earlyRiserRegenBoost: 0.2
+  earlyRiserMaxBoost: 0.1
+  fullnessDrainPerHourAwake: 5
+  fullnessDrainPerHourAsleep: 2
+  fullThreshold: 80
+  starvingStressPerHour: 2
+  fatiguePerHourAwake: 4
+  fatigueRecoveryPerHourAtBase: 2
+  fatigueRecoveryPerHourAsleep: 14
+  sleepyFatigue: 60
+  sleepyTrainingMultiplier: 0.5
+  collapseFatigue: 100
+  fatigueStaminaPenalty: 0.6
+  stressRecoveryPerHourAsleep: 5
+  stressRecoveryPerHourAtBase: 1
+  highStress: 60
+  stressedTrainingBondLoss: 1
+  stressedDayBondLoss: 1
+  hpRecoveryPerHourAsleep: 0.06
+  battleHours: 1
+  battleFatigue: 15
+  knockoutStress: 10
+  knockoutHpFraction: 0.1
+  teachHours: 2
+  teachStress: 5
+  disciplinePerDrill: 1.5
+  trainingFalloff: 1.5
+  skillPracticeHours: 1.5
+  skillPracticeFatigue: 10
+  skillPracticeStress: 3
+  masteryPerPractice: 8
+  obediencePerPractice: 2.5

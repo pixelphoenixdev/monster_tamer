@@ -1,0 +1,30 @@
+﻿%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d79c6b96531aa74692fc166e5eef81f, type: 3}
+  m_Name: Praise
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Care.CareActionDefinition
+  id: praise
+  displayName: Praise
+  description: Reward the last battle.
+  timeCostHours: 0.25
+  statChanges:
+  - stat: 8
+    amount: 3
+  - stat: 5
+    amount: 2
+  - stat: 9
+    amount: -3
+  fatigueChange: 0
+  fullnessChange: 0
+  hpRestore: 0
+  countsAsRest: 0
+  requiresBattleFeedback: 1

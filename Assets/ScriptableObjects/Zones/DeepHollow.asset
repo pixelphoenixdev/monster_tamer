@@ -1,0 +1,108 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a66e947a5ee2b445b48701fbfac5c1b, type: 3}
+  m_Name: DeepHollow
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.World.ExpeditionZoneDefinition
+  id: deep-hollow
+  displayName: Deep Hollow
+  description: A sunken wood further out. Everything here hits harder.
+  requiredPlayerLevel: 3
+  dayEncounters:
+  - species: {fileID: 11400000, guid: a19dec564e128724aabd993d218366a6, type: 2}
+    weight: 2
+    strength: 1.3
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.5
+    - food: {fileID: 11400000, guid: 82c7fa6fcf42d7645aee620cbcbfe485, type: 2}
+      amount: 1
+      chance: 0.2
+  - species: {fileID: 11400000, guid: a9063abb429a7494f984942f7c08abd6, type: 2}
+    weight: 1
+    strength: 1.2
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: 1a34fc88aed6e17438f806d89c035d84, type: 2}
+    weight: 1
+    strength: 1.2
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.5
+  nightEncounters:
+  - species: {fileID: 11400000, guid: a9063abb429a7494f984942f7c08abd6, type: 2}
+    weight: 3
+    strength: 1.4
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 3
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.6
+    - food: {fileID: 11400000, guid: 37452abcf796a304cb0e4598267d81bb, type: 2}
+      amount: 1
+      chance: 0.15
+  - species: {fileID: 11400000, guid: a19dec564e128724aabd993d218366a6, type: 2}
+    weight: 1
+    strength: 1.4
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 3
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: 4ca1d65ba3c752b46a2b9a36d4b6dc5f, type: 2}
+    weight: 2
+    strength: 1.3
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 3
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.5
+    - food: {fileID: 11400000, guid: 37452abcf796a304cb0e4598267d81bb, type: 2}
+      amount: 1
+      chance: 0.15
+  strengthPerDepth: 0.25
+  lootPerDepth: 0.5
+  nightStrength: 1.25
+  nodes:
+  - {fileID: 11400000, guid: 320d1adf4e4c97c41897fba98eba02bc, type: 2}
+  - {fileID: 11400000, guid: 6beb553c75b166d479f268b97fc96579, type: 2}
+  - {fileID: 11400000, guid: 32cc824922681c544b407dc0596fd80b, type: 2}
+  nodesPerStep: 3
+  rareDrops:
+  - item: {fileID: 11400000, guid: 6fdecc47dbcd4094aaac9bdd56099192, type: 2}
+    amount: 2
+  rareDropChance: 0.5
+  hoursToArrive: 4
+  hoursPerStepDeeper: 3
+  hoursHomePerStep: 1.5

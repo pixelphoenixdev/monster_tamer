@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 089bd282a427c9146a808af282f9ad83, type: 3}
+  m_Name: SunfruitBush
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.World.ResourceNodeDefinition
+  id: sunfruit-bush
+  displayName: Sunfruit Bush
+  sprite: {fileID: 21300000, guid: 1ba7a92b832fb5d48a4b3157204ac7b6, type: 3}
+  color: {r: 0.95, g: 0.8, b: 0.3, a: 1}
+  availability: 1
+  yields:
+  - item: {fileID: 11400000, guid: bcd2fd99f0ebce74ea115c98d59cc25f, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 0623aab3bf571ca46aa862e627a58632, type: 2}
+    amount: 2
+  harvestHours: 0.5

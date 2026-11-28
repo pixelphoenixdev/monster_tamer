@@ -1,0 +1,21 @@
+﻿%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4fbcdc5921637c6408f85959b1a11bf6, type: 3}
+  m_Name: GreensCrop
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Base.CropDefinition
+  id: greens
+  displayName: Greens
+  seed: {fileID: 11400000, guid: c41f39a7269962e4ca01fefd4df3a9bf, type: 2}
+  hoursToGrow: 24
+  harvest: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+  harvestAmount: 2
+  seedsReturned: 1

@@ -1,0 +1,77 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1902625798532628947
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8095892553801328920}
+  - component: {fileID: 6965013603806093735}
+  m_Layer: 0
+  m_Name: GameSession
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8095892553801328920
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902625798532628947}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6965013603806093735
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1902625798532628947}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fa6ffafe09e5244793e6de8e873e835, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Core.GameSession
+  startingSpecies: {fileID: 11400000, guid: dbf0cdea09a2bbc42ac32a9e3f2f8bd9, type: 2}
+  creatureName: Pip
+  careRules: {fileID: 11400000, guid: f7ddd6af227b70f4b997a9f4fafeecc3, type: 2}
+  lifecycleRules: {fileID: 11400000, guid: 691427046fcf3434684433fddfe46fc2, type: 2}
+  baseRules: {fileID: 11400000, guid: 77bfa92a2faac7940a00ae634fc23c78, type: 2}
+  content: {fileID: 11400000, guid: 115fa6016f99cbf4c8e14d4184da4fff, type: 2}
+  startingItems:
+  - item: {fileID: 11400000, guid: 0623aab3bf571ca46aa862e627a58632, type: 2}
+    amount: 3
+  - item: {fileID: 11400000, guid: c41f39a7269962e4ca01fefd4df3a9bf, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: bcd2fd99f0ebce74ea115c98d59cc25f, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+    amount: 4
+  - item: {fileID: 11400000, guid: dfdea12852c79f945a2977e23758f10c, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: bf936beddeaabcd429174ed3a43023b1, type: 2}
+    amount: 2
+  - item: {fileID: 11400000, guid: e06c81ed6c0b96846ba85b0ffa8b847f, type: 2}
+    amount: 5
+  startingFood:
+  - {fileID: 11400000, guid: 82c7fa6fcf42d7645aee620cbcbfe485, type: 2}
+  - {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+  - {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+  realSecondsPerGameDay: 1200
+  startDay: 1
+  startHour: 8
+  idleTimeScale: 30
+  loadOnStart: 1
+  autosaveDaily: 1

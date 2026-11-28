@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b1b57527aabce34e94a28222c18843b, type: 3}
+  m_Name: Scavenging
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Base.JobDefinition
+  id: scavenging
+  displayName: Scavenging
+  kind: 1
+  description: Picks through odds and ends and turns up the sort of things found in chests out in the world.
+  product: {fileID: 0}
+  dailyMaterials: []
+  dailyFood: {fileID: 0}
+  dailyFoodAmount: 0
+  hoursPerShift: 24

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15db6e2f653de5b49b7b5b4cb20ea4b6, type: 3}
+  m_Name: PuzzleGame
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Care.TrainingDrillDefinition
+  id: puzzle-game
+  displayName: Puzzle Game
+  stat: 7
+  nutrient: 0
+  baseGain: 3
+  reserveBonusGain: 0
+  nutrientUse: 30
+  timeCostHours: 1.5
+  fatigueChange: 6
+  fullnessChange: -4
+  sideEffects: []

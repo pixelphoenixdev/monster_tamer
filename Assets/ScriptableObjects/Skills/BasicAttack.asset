@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 263664a1b711cf243891e030e43fa78a, type: 3}
+  m_Name: BasicAttack
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Battle.SkillDefinition
+  id: basic-attack
+  displayName: Basic Attack
+  description: Free fallback strike.
+  element: {fileID: 0}
+  power: 20
+  staminaCost: 0
+  castTime: 0.2
+  recovery: 1
+  range: 1.3
+  cooldown: 0

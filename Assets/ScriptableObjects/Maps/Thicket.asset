@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ef98356aa7e1f64583de635508e590a, type: 3}
+  m_Name: Thicket
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Overworld.WorldMapDefinition
+  id: 
+  displayName: Tangled Thicket
+  description: Dense brush where the thorny ones lurk, day and night.
+  halfExtents: {x: 14, y: 8}
+  groundColor: {r: 0.3, g: 0.45, b: 0.26, a: 1}
+  exits:
+  - edge: 3
+    target: {fileID: 11400000, guid: 3c839b40b663fef4cba1813abd2ab62c, type: 2}
+    arriveAt: 1
+  - edge: 1
+    target: {fileID: 11400000, guid: e421605416d6be648a3686083948236d, type: 2}
+    arriveAt: 3
+  - edge: 0
+    target: {fileID: 11400000, guid: 900366df8db91744c98764c3786b8751, type: 2}
+    arriveAt: 2
+  - edge: 2
+    target: {fileID: 11400000, guid: 23cf0843e8176b442b7f63b79def5ca5, type: 2}
+    arriveAt: 0
+  enemies:
+  - species: {fileID: 11400000, guid: 677cce558b3eef049a558b9afd28da12, type: 2}
+    weight: 4
+    strength: 0.9
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: a19dec564e128724aabd993d218366a6, type: 2}
+    weight: 1
+    strength: 0.7
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: 0623aab3bf571ca46aa862e627a58632, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.4
+    - food: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+      amount: 1
+      chance: 0.2
+  - species: {fileID: 11400000, guid: 7e9f168b3114ff148a1f7cac1be55c49, type: 2}
+    weight: 3
+    strength: 0.8
+    loot:
+    - item: {fileID: 11400000, guid: c41f39a7269962e4ca01fefd4df3a9bf, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: bcd2fd99f0ebce74ea115c98d59cc25f, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.5
+    - food: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+      amount: 1
+      chance: 0.3
+  - species: {fileID: 11400000, guid: a9063abb429a7494f984942f7c08abd6, type: 2}
+    weight: 1
+    strength: 0.9
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: 1a34fc88aed6e17438f806d89c035d84, type: 2}
+    weight: 1
+    strength: 1
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.4
+  enemyCount: {x: 3, y: 4}
+  enemyStrength: 1
+  chestLoot:
+  - goods: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+    min: 2
+    max: 5
+    weight: 3
+  - goods: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+    min: 1
+    max: 3
+    weight: 2
+  - goods: {fileID: 11400000, guid: 37452abcf796a304cb0e4598267d81bb, type: 2}
+    min: 1
+    max: 1
+    weight: 1
+  - goods: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+    min: 1
+    max: 2
+    weight: 2
+  - goods: {fileID: 11400000, guid: dfdea12852c79f945a2977e23758f10c, type: 2}
+    min: 1
+    max: 2
+    weight: 2
+  - goods: {fileID: 11400000, guid: 2d5dc95ce92c87e4db6db5d3d37db1ad, type: 2}
+    min: 1
+    max: 1
+    weight: 1
+  - goods: {fileID: 11400000, guid: bf936beddeaabcd429174ed3a43023b1, type: 2}
+    min: 1
+    max: 1
+    weight: 2
+  - goods: {fileID: 11400000, guid: e06c81ed6c0b96846ba85b0ffa8b847f, type: 2}
+    min: 1
+    max: 2
+    weight: 1
+  chestCount: {x: 1, y: 3}
+  lootPerChest: {x: 1, y: 2}
+  bedChance: 0.3

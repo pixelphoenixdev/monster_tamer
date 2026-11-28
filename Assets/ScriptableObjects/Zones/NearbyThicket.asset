@@ -1,0 +1,106 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6a66e947a5ee2b445b48701fbfac5c1b, type: 3}
+  m_Name: NearbyThicket
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.World.ExpeditionZoneDefinition
+  id: nearby-thicket
+  displayName: Nearby Thicket
+  description: Scrub within sight of the base. Bramblets, mostly.
+  requiredPlayerLevel: 1
+  dayEncounters:
+  - species: {fileID: 11400000, guid: 677cce558b3eef049a558b9afd28da12, type: 2}
+    weight: 4
+    strength: 0.9
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: a19dec564e128724aabd993d218366a6, type: 2}
+    weight: 1
+    strength: 0.7
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: 0623aab3bf571ca46aa862e627a58632, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.4
+    - food: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+      amount: 1
+      chance: 0.2
+  - species: {fileID: 11400000, guid: 7e9f168b3114ff148a1f7cac1be55c49, type: 2}
+    weight: 3
+    strength: 0.8
+    loot:
+    - item: {fileID: 11400000, guid: c41f39a7269962e4ca01fefd4df3a9bf, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: bcd2fd99f0ebce74ea115c98d59cc25f, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.5
+    - food: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+      amount: 1
+      chance: 0.3
+  nightEncounters:
+  - species: {fileID: 11400000, guid: a9063abb429a7494f984942f7c08abd6, type: 2}
+    weight: 1
+    strength: 0.9
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: a19dec564e128724aabd993d218366a6, type: 2}
+    weight: 2
+    strength: 0.9
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.4
+  - species: {fileID: 11400000, guid: 1a34fc88aed6e17438f806d89c035d84, type: 2}
+    weight: 1
+    strength: 1
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.4
+  strengthPerDepth: 0.25
+  lootPerDepth: 0.5
+  nightStrength: 1.25
+  nodes:
+  - {fileID: 11400000, guid: 320d1adf4e4c97c41897fba98eba02bc, type: 2}
+  - {fileID: 11400000, guid: 6beb553c75b166d479f268b97fc96579, type: 2}
+  - {fileID: 11400000, guid: 71295d2c44a4d9b49ab0951ed7aa4ff0, type: 2}
+  - {fileID: 11400000, guid: 32cc824922681c544b407dc0596fd80b, type: 2}
+  nodesPerStep: 3
+  rareDrops:
+  - item: {fileID: 11400000, guid: 6fdecc47dbcd4094aaac9bdd56099192, type: 2}
+    amount: 1
+  rareDropChance: 0.35
+  hoursToArrive: 2
+  hoursPerStepDeeper: 2
+  hoursHomePerStep: 1

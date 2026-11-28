@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ef98356aa7e1f64583de635508e590a, type: 3}
+  m_Name: Marsh
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Overworld.WorldMapDefinition
+  id: 
+  displayName: Murky Marsh
+  description: Boggy ground south of the thicket, where the night-thorns gather.
+  halfExtents: {x: 12, y: 12}
+  groundColor: {r: 0.28, g: 0.4, b: 0.36, a: 1}
+  exits:
+  - edge: 0
+    target: {fileID: 11400000, guid: b68c8a0388a9f2847a3869f7ea14b0c6, type: 2}
+    arriveAt: 2
+  - edge: 1
+    target: {fileID: 11400000, guid: 1e0d8d576bf9abd469a99c16d8fc77b6, type: 2}
+    arriveAt: 3
+  enemies:
+  - species: {fileID: 11400000, guid: a19dec564e128724aabd993d218366a6, type: 2}
+    weight: 1
+    strength: 0.80499995
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 1
+    - item: {fileID: 11400000, guid: 0623aab3bf571ca46aa862e627a58632, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.4
+    - food: {fileID: 11400000, guid: 394aee9bd7279f9479d76ed02cbf60d9, type: 2}
+      amount: 1
+      chance: 0.2
+  - species: {fileID: 11400000, guid: a9063abb429a7494f984942f7c08abd6, type: 2}
+    weight: 1
+    strength: 1.035
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: 1a34fc88aed6e17438f806d89c035d84, type: 2}
+    weight: 1
+    strength: 1.15
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.4
+  enemyCount: {x: 3, y: 4}
+  enemyStrength: 1
+  chestLoot:
+  - goods: {fileID: 11400000, guid: c41f39a7269962e4ca01fefd4df3a9bf, type: 2}
+    min: 1
+    max: 3
+    weight: 3
+  - goods: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+    min: 1
+    max: 2
+    weight: 2
+  - goods: {fileID: 11400000, guid: 37452abcf796a304cb0e4598267d81bb, type: 2}
+    min: 1
+    max: 1
+    weight: 1
+  - goods: {fileID: 11400000, guid: 6fdecc47dbcd4094aaac9bdd56099192, type: 2}
+    min: 1
+    max: 1
+    weight: 1
+  - goods: {fileID: 11400000, guid: bf936beddeaabcd429174ed3a43023b1, type: 2}
+    min: 1
+    max: 2
+    weight: 2
+  chestCount: {x: 1, y: 3}
+  lootPerChest: {x: 1, y: 2}
+  bedChance: 0.3

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15db6e2f653de5b49b7b5b4cb20ea4b6, type: 3}
+  m_Name: GuardPractice
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Care.TrainingDrillDefinition
+  id: guard-practice
+  displayName: Guard Practice
+  stat: 3
+  nutrient: 3
+  baseGain: 1
+  reserveBonusGain: 3
+  nutrientUse: 30
+  timeCostHours: 2
+  fatigueChange: 10
+  fullnessChange: -6
+  sideEffects: []

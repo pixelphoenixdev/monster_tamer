@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1827a8593aebb4842b3c9327629b8fc6, type: 3}
+  m_Name: Guard
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Battle.CommandDefinition
+  id: guard
+  displayName: Guard
+  description: Brace and take much less damage.
+  kind: 1
+  criterion: 0
+  tactic: 0
+  complexity: 0.3
+  cooldownSeconds: 2
+  orderDuration: 2
+  holdUntilNextCommand: 1
+  actionCost: 1
+  icon: {fileID: 0}
+  alwaysKnown: 0
+  intelligenceRequired: 0
+  prerequisite: {fileID: 0}

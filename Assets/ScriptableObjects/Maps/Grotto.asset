@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ef98356aa7e1f64583de635508e590a, type: 3}
+  m_Name: Grotto
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Overworld.WorldMapDefinition
+  id: 
+  displayName: Sunken Grotto
+  description: A flooded cave below the hollow. The toughest creatures, the richest finds.
+  halfExtents: {x: 12, y: 12}
+  groundColor: {r: 0.25, g: 0.28, b: 0.38, a: 1}
+  exits:
+  - edge: 3
+    target: {fileID: 11400000, guid: 23cf0843e8176b442b7f63b79def5ca5, type: 2}
+    arriveAt: 1
+  - edge: 0
+    target: {fileID: 11400000, guid: e421605416d6be648a3686083948236d, type: 2}
+    arriveAt: 2
+  enemies:
+  - species: {fileID: 11400000, guid: a19dec564e128724aabd993d218366a6, type: 2}
+    weight: 2
+    strength: 1.625
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.5
+    - food: {fileID: 11400000, guid: 82c7fa6fcf42d7645aee620cbcbfe485, type: 2}
+      amount: 1
+      chance: 0.2
+  - species: {fileID: 11400000, guid: a9063abb429a7494f984942f7c08abd6, type: 2}
+    weight: 1
+    strength: 1.5
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 2
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: 1a34fc88aed6e17438f806d89c035d84, type: 2}
+    weight: 1
+    strength: 1.5
+    loot:
+    - item: {fileID: 11400000, guid: 445304a1230750747bd48d9a61488b85, type: 2}
+      amount: 2
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 1
+    food:
+    - food: {fileID: 11400000, guid: 66d59d9b4a850be47bc14d964806d04f, type: 2}
+      amount: 1
+      chance: 0.5
+  - species: {fileID: 11400000, guid: 4ca1d65ba3c752b46a2b9a36d4b6dc5f, type: 2}
+    weight: 2
+    strength: 1.625
+    loot:
+    - item: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+      amount: 3
+    food:
+    - food: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+      amount: 1
+      chance: 0.5
+    - food: {fileID: 11400000, guid: 37452abcf796a304cb0e4598267d81bb, type: 2}
+      amount: 1
+      chance: 0.15
+  enemyCount: {x: 3, y: 5}
+  enemyStrength: 1
+  chestLoot:
+  - goods: {fileID: 11400000, guid: 6fdecc47dbcd4094aaac9bdd56099192, type: 2}
+    min: 1
+    max: 2
+    weight: 2
+  - goods: {fileID: 11400000, guid: 4ef87393ba96bca4da66f5b8ff8b71b9, type: 2}
+    min: 1
+    max: 1
+    weight: 1
+  - goods: {fileID: 11400000, guid: 2d5dc95ce92c87e4db6db5d3d37db1ad, type: 2}
+    min: 1
+    max: 1
+    weight: 2
+  - goods: {fileID: 11400000, guid: 48efacfea1c6717429bdf4b2b00d1c46, type: 2}
+    min: 2
+    max: 5
+    weight: 2
+  - goods: {fileID: 11400000, guid: 7a0a4a8923f138841a27e3fb917a9118, type: 2}
+    min: 2
+    max: 3
+    weight: 2
+  - goods: {fileID: 11400000, guid: bf936beddeaabcd429174ed3a43023b1, type: 2}
+    min: 1
+    max: 2
+    weight: 2
+  chestCount: {x: 2, y: 3}
+  lootPerChest: {x: 2, y: 3}
+  bedChance: 0.25

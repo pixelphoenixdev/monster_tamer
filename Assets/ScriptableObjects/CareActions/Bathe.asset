@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d79c6b96531aa74692fc166e5eef81f, type: 3}
+  m_Name: Bathe
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Care.CareActionDefinition
+  id: bathe
+  displayName: Bathe
+  description: Clean and calm.
+  timeCostHours: 0.5
+  statChanges:
+  - stat: 9
+    amount: -5
+  - stat: 8
+    amount: 1
+  fatigueChange: 0
+  fullnessChange: 0
+  hpRestore: 0
+  countsAsRest: 0
+  requiresBattleFeedback: 0

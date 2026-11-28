@@ -1,0 +1,51 @@
+# Unity-generated folders (rebuilt from Assets/, Packages/ and ProjectSettings/)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uild/
+/[Bb]uilds/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Unity's crash-recovery copies of open scenes
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+
+# IDE and solution files Unity regenerates
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Build artefacts
+*.apk
+*.aab
+*.unitypackage
+*.app
+sysinfo.txt
+crashlytics-build.properties
+
+# Test run summaries written by Creature Game → Tests
+/TestSummary-*.txt
+
+# Per-machine settings
+.mcp.json
+.claude/settings.local.json
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini

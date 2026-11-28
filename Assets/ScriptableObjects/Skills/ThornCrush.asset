@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 263664a1b711cf243891e030e43fa78a, type: 3}
+  m_Name: ThornCrush
+  m_EditorClassIdentifier: CreatureGame::CreatureGame.Battle.SkillDefinition
+  id: thorn-crush
+  displayName: Thorn Crush
+  description: Slow, telegraphed heavy hit.
+  element: {fileID: 11400000, guid: a84edf2bc95448c43b8c70bb09adf70d, type: 2}
+  power: 45
+  staminaCost: 30
+  castTime: 1.3
+  recovery: 1
+  range: 1.5
+  cooldown: 6
